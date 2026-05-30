@@ -1,0 +1,15 @@
+# Exclude Secure Parameter Files
+~/bujo_automation/config.conf
+scripts/config.conf
+.env
+*.secret
+
+# Exclude Local Media Captures and Output Buffers
+*.jpg
+*.png
+*parsed_page.txt
+cleaned.jpg
+
+# Node.js Workspace Overheads
+node_modules/
+npm-debug.log
